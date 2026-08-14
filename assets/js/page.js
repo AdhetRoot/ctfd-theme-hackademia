@@ -1,5 +1,6 @@
 import Alpine from "alpinejs";
 import CTFd from "./index";
+import './particles-init.js';
 
 window.CTFd = CTFd;
 window.Alpine = Alpine;
